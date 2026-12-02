@@ -1,0 +1,6 @@
+// The Wax Box: static site served from Dawn's own Cloudflare account.
+{
+  "name": "sl-clients",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public", "not_found_handling": "404-page" }
+}

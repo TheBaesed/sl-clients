@@ -1,0 +1,7 @@
+// Fallback if the Cloudflare project's root directory is the repo root.
+// Each client project should set its root directory to its own folder (e.g. waxbox).
+{
+  "name": "sl-clients",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./waxbox/public", "not_found_handling": "404-page" }
+}
