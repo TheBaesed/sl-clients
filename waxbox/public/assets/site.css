@@ -43,7 +43,7 @@ nav a{text-decoration:none;font-weight:600;font-size:.98rem;min-height:44px;disp
 nav a:hover{color:var(--orange-ink)}
 
 /* hero: burnt orange, big classy type, photos stacked like boxes */
-.top{background:var(--burnt);border-bottom:0;backdrop-filter:none}
+.top{background:var(--burnt);border-bottom:4px solid #fff;backdrop-filter:none}
 .brand{background:#fff;border-radius:10px;padding:8px;box-shadow:0 10px 24px -16px rgba(0,0,0,.55)}
 .logo{width:112px;height:112px}
 nav a{color:var(--ink)}
