@@ -6,6 +6,6 @@ no build command). Pushing to `main` puts changes live.
 
 | Folder | Client | Domain |
 |---|---|---|
-| waxbox | The Wax Box | waxboxcleveland.com |
+| waxbox | The Wax Box | thewaxbox.org |
 
 Sources and build scripts live in the saltandlightweb repo under `kit/clients/`.
